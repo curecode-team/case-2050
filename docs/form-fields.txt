@@ -35,6 +35,8 @@ Quadripartite Joint Secretariat on AMR (FAO, UNEP, WHO, WOAH). One Health Joint 
 https://case2050.s3-website.ir-central1.arvanstorage.ir
 دریافت فایل زیپ بازی (نسخه آفلاین کامل):
 https://case2050.s3-website.ir-central1.arvanstorage.ir/case-2050.zip
+مخزن گیت‌هاب پروژه (کد و اسناد تیم):
+https://github.com/curecode-team/case-2050
 
 ۸. توضیحات فنی یا راهنمای اجرای اثر
 بازی تحت وب است و نیازی به نصب، ثبت‌نام یا ورود ندارد. لینک آنلاین را در مرورگر تلفن همراه یا رایانه باز کنید، متن مقدمه را بخوانید و روی «تأیید» بزنید. سپس یکی از دو مسیر را انتخاب کنید: مسیر عمومی برای عموم مردم و خانواده‌ها، یا «اتاق کارشناسان» برای دانشجویان علوم پزشکی و کادر درمان.
