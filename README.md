@@ -21,4 +21,4 @@ https://case2050.s3-website.ir-central1.arvanstorage.ir/case-2050.zip
 - JMIR Medical Education 2026; JMIR Serious Games 2024; Antibiotics 2026
 
 ## تیم
-CureCode — Medical Center (medicalcentre.ir | @medical_CEN)
+CureCode 
